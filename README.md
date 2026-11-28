@@ -26,8 +26,7 @@ Here are some ideas to get you started:
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=SamitKumar1&layout=compact&langs_count=6&theme=dark)](https://github-stats-extended.vercel.app/api/top-langs?username=SamitKumar1&layout=compact&langs_count=6&theme=dark)
 
 ✍️ Random Dev Quote
-
-![Quote](https://github-readme-quotes-bay.vercel.app/quote?theme=dark)
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
 
 
 [![Neighborhood Quality Score](https://github-stats-extended.vercel.app/api/pin?username=SamitKumar1&repo=Neighborhood-Quality-Score&theme=dark_github_repocard)](https://github.com/SamitKumar1/Neighborhood-Quality-Score)
