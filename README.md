@@ -15,8 +15,8 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-# Profile-Readme
-### 🧠 Tech Stack
+
+### 💻 Tech Stack
 
 <p align="center">
   <a href="https://skillicons.dev">
