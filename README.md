@@ -16,7 +16,13 @@ Here are some ideas to get you started:
 -->
 
 # Profile-Readme
+### 🧠 Tech Stack
 
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=anaconda,c,css,docker,fastapi,git,github,html,java,js,mongodb,mysql,nodejs,postgres,prisma,py,pytorch,react,redis,spring,tensorflow,ts" />
+  </a>
+</p>
 
 
 
